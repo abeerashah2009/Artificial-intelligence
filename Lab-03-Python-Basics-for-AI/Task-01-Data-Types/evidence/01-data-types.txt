@@ -1,0 +1,8 @@
+Fruits: ['apple', 'banana', 'cherry']
+Second element: 20
+Fourth element: 40
+Tuple: (21.5, 22.8, 19.6, 20.0)
+First value: 21.5
+Last value: 20.0
+Dictionary: {'title': '1984', 'author': 'George Orwell', 'year': 1949}
+Book title: 1984
