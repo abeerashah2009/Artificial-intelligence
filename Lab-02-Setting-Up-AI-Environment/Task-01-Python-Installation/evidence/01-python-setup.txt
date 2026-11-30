@@ -1,0 +1,15 @@
+===== OPERATING SYSTEM =====
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+VERSION_ID="24.04"
+
+===== PYTHON VERSION =====
+Python 3.12.3
+
+===== SYSTEM PIP VERSION =====
+pip 24.0 from /usr/lib/python3/dist-packages/pip (python 3.12)
+
+===== VIRTUAL ENVIRONMENT PYTHON =====
+Python 3.12.3
+
+===== VIRTUAL ENVIRONMENT PIP =====
+pip 24.0 from /home/ubuntu/ai-lab/venv/lib/python3.12/site-packages/pip (python 3.12)

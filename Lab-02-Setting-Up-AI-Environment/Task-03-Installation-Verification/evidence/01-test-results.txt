@@ -1,0 +1,11 @@
+===== NUMPY TEST =====
+NumPy array: [1 2 3 4 5]
+
+===== PANDAS TEST =====
+Pandas DataFrame:
+     Name  Age
+0  Alice   24
+1    Bob   30
+
+===== SCIKIT-LEARN TEST =====
+Iris dataset, target names: ['setosa' 'versicolor' 'virginica']
