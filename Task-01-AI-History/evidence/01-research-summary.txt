@@ -1,0 +1,9 @@
+Task 1 evidence: AI history research
+Topics covered:
+- Alan Turing and the 1950 imitation game
+- Logic Theorist (1955)
+- Dartmouth Conference (1956)
+- IBM Deep Blue (1997)
+- Deep learning and neural network milestones
+- AlexNet (2012), Transformers (2017), ChatGPT (2022)
+Detailed written work: ../ai-history.md

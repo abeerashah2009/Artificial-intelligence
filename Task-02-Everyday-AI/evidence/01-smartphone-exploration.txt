@@ -1,0 +1,41 @@
+SMARTPHONE AI EXPLORATION
+=========================
+
+Device reference: iPhone
+Purpose: Identify common AI-powered features in everyday smartphone use.
+
+1. Siri - Voice Assistant
+   Example: Asking Siri for weather information or setting a reminder.
+   AI concept: Speech recognition and natural language processing.
+   Benefit: Hands-free access to information and phone functions.
+
+2. Photos - Visual Recognition
+   Example: Using Visual Look Up, where available, to identify objects,
+   plants, or animals in a photo.
+   AI concept: Computer vision and image recognition.
+   Benefit: Helps users understand and organize visual information.
+
+3. Translation
+   Example: Translating a sentence using Apple Translate or Google Translate.
+   AI concept: Natural language processing and machine translation.
+   Benefit: Helps people communicate across language barriers.
+
+4. Maps - Navigation
+   Example: Using traffic-aware route suggestions in a navigation app.
+   AI concept: Predictive analysis and machine learning.
+   Benefit: Helps users choose routes and estimate travel time.
+
+5. Keyboard Suggestions
+   Example: Using predictive text and autocorrect while typing.
+   AI concept: Language prediction and pattern recognition.
+   Benefit: Can make typing faster and reduce common spelling errors.
+
+Conclusion:
+Smartphones provide several everyday examples of AI, including voice
+assistants, image recognition, translation, navigation, and predictive
+text. Feature availability and performance can vary by device, region,
+language, and application settings.
+
+Evidence note:
+This document records practical feature examples for study. It does not
+claim that each feature was personally tested on the device.

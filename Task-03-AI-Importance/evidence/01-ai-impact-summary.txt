@@ -1,0 +1,18 @@
+Task 3 evidence: AI importance summary
+Covered sectors:
+- Healthcare
+- Finance
+- Transportation
+- Customer service
+Covered future potential:
+- Education
+- Scientific research
+- Accessibility
+- Industrial automation
+Responsible AI topics:
+- Accuracy
+- Fairness
+- Privacy
+- Security
+- Human oversight
+Detailed written work: ../ai-importance.md
