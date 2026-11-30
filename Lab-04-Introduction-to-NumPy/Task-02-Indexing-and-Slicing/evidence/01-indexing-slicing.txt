@@ -1,0 +1,4 @@
+Accessed Element: 3
+Sliced Array:
+[[2 3]
+ [5 6]]

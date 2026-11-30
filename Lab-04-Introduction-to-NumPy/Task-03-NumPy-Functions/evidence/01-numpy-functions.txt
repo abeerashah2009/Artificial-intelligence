@@ -1,0 +1,16 @@
+1D Array: [1 2 3 4 5]
+2D Array:
+[[1 2 3]
+ [4 5 6]]
+Accessed Element: 3
+Sliced Array:
+[[2 3]
+ [5 6]]
+Reshaped Array:
+[[1]
+ [2]
+ [3]
+ [4]
+ [5]]
+Mean: 3.0
+Total Sum: 21
