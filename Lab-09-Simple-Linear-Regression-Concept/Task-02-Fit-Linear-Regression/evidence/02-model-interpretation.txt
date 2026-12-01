@@ -1,0 +1,10 @@
+Simple Linear Regression models the relationship between one input feature and one numerical target.
+
+Slope: 200
+Intercept: -50000
+R-squared: 1.0
+
+The slope means the predicted house price increases by $200 for each additional square foot.
+The intercept is the mathematical prediction at zero square feet and has no practical meaning for this dataset.
+R-squared of 1.0 indicates a perfect fit to these seven data points.
+The predicted price for a 2200 square foot house is $390000.

@@ -1,0 +1,4 @@
+The dataset contains seven house records.
+Size and Price are continuous numerical variables.
+Both columns have zero missing values.
+The dataset is clean and ready for regression analysis.

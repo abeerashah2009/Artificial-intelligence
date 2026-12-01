@@ -1,0 +1,4 @@
+The scatter plot displays the seven house-size and price observations.
+The red regression line passes through the observations.
+The maximum absolute residual is approximately zero.
+This confirms that the model fits the supplied perfectly linear dataset.

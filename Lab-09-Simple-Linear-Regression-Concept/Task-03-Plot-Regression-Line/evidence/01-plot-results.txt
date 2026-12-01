@@ -1,0 +1,11 @@
+===== REGRESSION VISUALIZATION =====
+Slope: 200.0
+Intercept: -50000.0
+R-squared: 1.0
+Maximum absolute residual: 0.0000000001
+Graph saved: regression.png
+
+===== INTERPRETATION =====
+The points lie on the fitted regression line.
+The slope represents the predicted price increase per square foot.
+The intercept is the predicted price at zero square feet.

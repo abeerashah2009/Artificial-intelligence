@@ -1,0 +1,9 @@
+===== LINEAR REGRESSION RESULTS =====
+Coefficient (Slope): 200.0
+Intercept: -50000.0
+R-squared: 1.0
+Predicted price for 2200 sqft: 390000.0
+
+===== INTERPRETATION =====
+Each additional square foot increases predicted price by $200.
+The model predicts $390,000 for a 2200 sqft house.
