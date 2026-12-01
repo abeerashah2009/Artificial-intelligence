@@ -1,0 +1,9 @@
+id,numeric_column,categorical_column
+1,10,London
+2,20,Paris
+3,,London
+4,40,Berlin
+5,50,
+6,60,Paris
+7,,Berlin
+8,80,London

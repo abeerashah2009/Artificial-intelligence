@@ -1,0 +1,30 @@
+Null counts before:
+id                    0
+numeric_column        2
+categorical_column    1
+dtype: int64
+
+Rows after dropna: 5
+   id  numeric_column categorical_column
+0   1            10.0             London
+1   2            20.0              Paris
+3   4            40.0             Berlin
+5   6            60.0              Paris
+7   8            80.0             London
+
+Null counts after:
+id                    0
+numeric_column        0
+categorical_column    0
+dtype: int64
+
+Filled dataset:
+   id  numeric_column categorical_column
+0   1       10.000000             London
+1   2       20.000000              Paris
+2   3       43.333333             London
+3   4       40.000000             Berlin
+4   5       50.000000            Unknown
+5   6       60.000000              Paris
+6   7       43.333333             Berlin
+7   8       80.000000             London

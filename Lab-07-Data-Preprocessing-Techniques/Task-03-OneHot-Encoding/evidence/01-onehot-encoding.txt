@@ -1,0 +1,15 @@
+Encoded columns: ['id', 'numeric_column', 'normalized_column', 'categorical_column_Berlin', 'categorical_column_London', 'categorical_column_Paris', 'categorical_column_Unknown']
+   id  numeric_column  ...  categorical_column_Paris  categorical_column_Unknown
+0   1       10.000000  ...                         0                           0
+1   2       20.000000  ...                         1                           0
+2   3       43.333333  ...                         0                           0
+3   4       40.000000  ...                         0                           0
+4   5       50.000000  ...                         0                           1
+
+[5 rows x 7 columns]
+
+Unknown category rows:
+   id  numeric_column  ...  categorical_column_Paris  categorical_column_Unknown
+4   5            50.0  ...                         0                           1
+
+[1 rows x 7 columns]
