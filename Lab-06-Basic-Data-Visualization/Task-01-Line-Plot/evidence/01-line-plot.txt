@@ -1,0 +1,4 @@
+Task 1: Line Plot
+Data: x=[1,2,3,4,5], y=[2,3,5,7,11]
+line.png: PNG image data, 640 x 480, 8-bit/color RGBA, non-interlaced
+-rw-rw-r-- 1 ubuntu ubuntu 21K Dec  1 02:45 line.png

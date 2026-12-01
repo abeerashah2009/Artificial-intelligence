@@ -1,0 +1,5 @@
+Task 2: Bar Chart
+Categories: A, B, C, D
+Values: 4, 7, 1, 8
+bar.png: PNG image data, 640 x 480, 8-bit/color RGBA, non-interlaced
+-rw-rw-r-- 1 ubuntu ubuntu 13K Dec  1 02:45 bar.png

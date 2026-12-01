@@ -1,0 +1,4 @@
+Task 3: Histogram
+Random normal distribution: 1000 values, seed 42, 30 bins
+hist.png: PNG image data, 640 x 480, 8-bit/color RGBA, non-interlaced
+-rw-rw-r-- 1 ubuntu ubuntu 14K Dec  1 02:45 hist.png
