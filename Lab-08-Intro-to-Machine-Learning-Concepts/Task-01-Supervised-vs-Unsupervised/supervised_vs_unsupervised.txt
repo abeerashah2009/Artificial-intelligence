@@ -1,0 +1,20 @@
+SUPERVISED LEARNING
+Supervised learning uses labeled data containing input features and
+known output labels. The algorithm learns the relationship between
+inputs and outputs to make predictions on new data.
+
+Key concept: Labeled Data.
+
+UNSUPERVISED LEARNING
+Unsupervised learning uses input data without output labels.
+The algorithm discovers hidden patterns, structures, and similarities.
+
+Key concept: Cluster Analysis.
+
+MAIN DIFFERENCES
+1. Supervised learning uses labeled data.
+2. Unsupervised learning uses unlabeled data.
+3. Supervised learning predicts known target values.
+4. Unsupervised learning discovers hidden structures.
+5. Classification and regression are supervised tasks.
+6. Clustering and dimensionality reduction are unsupervised tasks.

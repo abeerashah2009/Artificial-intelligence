@@ -1,0 +1,25 @@
+SUPERVISED LEARNING EXAMPLES
+
+1. Classification:
+   Spam detection assigns emails to spam or non-spam categories.
+2. Regression:
+   House price prediction estimates continuous property prices.
+
+UNSUPERVISED LEARNING EXAMPLES
+
+1. Clustering:
+   Customer segmentation groups customers with similar behavior.
+2. Dimensionality Reduction:
+   Principal Component Analysis (PCA) reduces the number of features.
+
+PRACTICAL ALGORITHMS
+- k-Nearest Neighbors (k-NN): Supervised classification.
+- k-Means: Unsupervised clustering.
+- PCA: Unsupervised dimensionality reduction.
+===== TASK 2: UNSUPERVISED LEARNING - K-MEANS =====
+Dataset samples: 300
+Algorithm: k-Means
+Number of clusters: 4
+Cluster distribution: {0: 75, 1: 75, 2: 75, 3: 75}
+Graph saved: Task-02-Example-Tasks/kmeans_clustering.png
+

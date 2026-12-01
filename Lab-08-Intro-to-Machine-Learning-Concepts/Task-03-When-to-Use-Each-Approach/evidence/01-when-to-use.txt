@@ -1,0 +1,30 @@
+WHEN TO USE SUPERVISED LEARNING
+Use supervised learning when labeled training data is available
+and the goal is to predict a category or numerical value.
+
+Examples:
+- Sentiment analysis
+- Weather forecasting
+- Email spam detection
+- House price prediction
+
+WHEN TO USE UNSUPERVISED LEARNING
+Use unsupervised learning when data has no target labels and the goal
+is to discover patterns, relationships, or unusual observations.
+
+Examples:
+- Customer segmentation
+- Market basket analysis
+- Anomaly detection
+- Data exploration and dimensionality reduction
+
+CONCLUSION
+Choose supervised learning for prediction using labeled examples.
+Choose unsupervised learning for discovering patterns in unlabeled data.
+===== TASK 3: WHEN TO USE EACH APPROACH =====
+Supervised: Use labeled data for prediction and classification.
+Unsupervised: Use unlabeled data to discover hidden patterns.
+k-NN is a supervised classification algorithm.
+k-Means is an unsupervised clustering algorithm.
+
+All machine learning examples completed successfully.

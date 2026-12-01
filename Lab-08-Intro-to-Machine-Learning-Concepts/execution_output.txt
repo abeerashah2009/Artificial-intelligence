@@ -1,0 +1,22 @@
+===== TASK 1: SUPERVISED LEARNING - k-NN =====
+Dataset: Iris
+Training samples: 120
+Testing samples: 30
+Algorithm: k-Nearest Neighbors
+Accuracy: 1.00
+Supervised learning uses known target labels.
+
+===== TASK 2: UNSUPERVISED LEARNING - K-MEANS =====
+Dataset samples: 300
+Algorithm: k-Means
+Number of clusters: 4
+Cluster distribution: {0: 75, 1: 75, 2: 75, 3: 75}
+Graph saved: Task-02-Example-Tasks/kmeans_clustering.png
+
+===== TASK 3: WHEN TO USE EACH APPROACH =====
+Supervised: Use labeled data for prediction and classification.
+Unsupervised: Use unlabeled data to discover hidden patterns.
+k-NN is a supervised classification algorithm.
+k-Means is an unsupervised clustering algorithm.
+
+All machine learning examples completed successfully.
