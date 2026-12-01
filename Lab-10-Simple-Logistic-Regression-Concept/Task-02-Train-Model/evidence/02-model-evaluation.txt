@@ -1,0 +1,68 @@
+===== DATASET =====
+   study_hours  pass_fail
+0            1          0
+1            2          0
+2            3          0
+3            4          0
+4            5          1
+5            6          1
+6            7          1
+7            8          1
+8            9          1
+9           10          1
+
+===== DATASET INFORMATION =====
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 10 entries, 0 to 9
+Data columns (total 2 columns):
+ #   Column       Non-Null Count  Dtype
+---  ------       --------------  -----
+ 0   study_hours  10 non-null     int64
+ 1   pass_fail    10 non-null     int64
+dtypes: int64(2)
+memory usage: 292.0 bytes
+
+===== MISSING VALUES =====
+study_hours    0
+pass_fail      0
+dtype: int64
+
+===== DATA SPLIT =====
+Training samples: 6
+Testing samples: 4
+
+===== MODEL TRAINING =====
+Logistic Regression model trained successfully.
+
+===== MODEL PREDICTIONS =====
+             Actual  Predicted
+Study Hours
+1                 0          0
+3                 0          0
+7                 1          1
+9                 1          1
+
+===== MODEL ACCURACY =====
+Accuracy: 100.00%
+
+===== CONFUSION MATRIX =====
+[[2 0]
+ [0 2]]
+Rows: Actual classes (0, 1)
+Columns: Predicted classes (0, 1)
+
+===== MODEL COEFFICIENTS =====
+Coefficient: 0.9760
+Intercept: -4.1941
+
+===== MODEL INTERPRETATION =====
+Positive coefficient: True
+Negative intercept: True
+Decision boundary: 4.30 study hours
+Decision boundary is between 4 and 5 study hours.
+
+===== PLOTS GENERATED =====
+data.png
+pass_fail.png
+
+Lab 10 model execution completed successfully.
