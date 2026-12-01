@@ -1,0 +1,16 @@
+First five rows:
+    name   age   salary department
+0  Alice  29.0  52000.0      Sales
+1    Bob  35.0  61000.0         IT
+2  Carol   NaN  58000.0         HR
+3   Dave  42.0  75000.0         IT
+4    Eve  31.0      NaN      Sales
+
+Basic statistics:
+             age        salary
+count  17.000000     17.000000
+mean   34.882353  65529.411765
+std     6.019576  13370.291915
+min    26.000000  47000.000000
+25%    30.000000  55000.000000
+50%    35.000000  66000.000000

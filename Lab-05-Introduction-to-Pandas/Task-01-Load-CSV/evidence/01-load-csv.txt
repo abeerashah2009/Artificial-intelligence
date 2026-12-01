@@ -1,0 +1,2 @@
+Shape before dropna: (20, 4)
+

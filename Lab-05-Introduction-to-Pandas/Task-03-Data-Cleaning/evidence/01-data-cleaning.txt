@@ -1,0 +1,17 @@
+max    45.000000  91000.000000
+
+Missing values before cleaning:
+name          0
+age           3
+salary        3
+department    0
+dtype: int64
+
+Shape after dropna: (14, 4)
+
+Missing values after cleaning:
+name          0
+age           0
+salary        0
+department    0
+dtype: int64
