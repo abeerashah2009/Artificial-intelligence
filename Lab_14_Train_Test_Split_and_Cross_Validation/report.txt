@@ -1,0 +1,75 @@
+LAB 14: TRAIN-TEST SPLIT AND CROSS-VALIDATION
+=============================================
+
+1. DATASET
+----------
+Dataset: Iris (Scikit-learn built-in dataset)
+Total records: 150
+Features: 4
+Classes: 3
+Records per class: 50
+
+2. TRAIN-TEST SPLIT
+-------------------
+Method: train_test_split
+Test size: 20%
+Random state: 42
+Stratification: Enabled
+
+Training shape: (120, 4)
+Testing shape: (30, 4)
+
+Training class distribution:
+Class 0: 40
+Class 1: 40
+Class 2: 40
+
+Testing class distribution:
+Class 0: 10
+Class 1: 10
+Class 2: 10
+
+3. STRATIFIED 5-FOLD CROSS-VALIDATION
+-------------------------------------
+Model: Logistic Regression
+Maximum iterations: 200
+Solver: liblinear
+Number of folds: 5
+Shuffle: Enabled
+Random state: 42
+
+Fold scores:
+0.967, 1.000, 0.900, 0.933, 1.000
+
+Mean CV score: 0.960
+Standard deviation: 0.039
+
+4. MODEL EVALUATION
+-------------------
+Single train-test split score: 0.967
+
+Scores with different random seeds:
+Random state 1: 0.967
+Random state 2: 1.000
+Random state 3: 0.933
+
+Standard deviation across split scores: 0.027
+
+5. COMPARISON AND CONCLUSION
+----------------------------
+The stratified train-test split maintained the class distribution
+in both training and testing datasets.
+
+The single split achieved an accuracy score of 0.967.
+The mean score from five-fold cross-validation was 0.960.
+
+Repeated splits produced slightly different scores depending on
+the random seed. This demonstrates why evaluation using only one
+train-test split may provide a variable estimate.
+
+Cross-validation evaluates the model over five different folds
+and provides an average performance estimate.
+
+The experiment successfully demonstrated dataset preparation,
+stratified splitting, cross-validation, model evaluation, and
+comparison of evaluation results.
