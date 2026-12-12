@@ -1,0 +1,48 @@
+Lab 13: Evaluating Classification Models
+Task 3: Interpretation of Results
+
+The Random Forest classifier was trained and evaluated using the Iris dataset.
+
+1. Confusion Matrix
+
+[[19  0  0]
+ [ 0 13  0]
+ [ 0  0 13]]
+
+The confusion matrix shows that all 45 test samples were classified correctly. The diagonal values represent correct predictions, while all off-diagonal values are zero, indicating no incorrect classifications.
+
+2. Classification Metrics
+
+Setosa:
+Precision: 1.00
+Recall: 1.00
+F1-score: 1.00
+Support: 19
+
+Versicolor:
+Precision: 1.00
+Recall: 1.00
+F1-score: 1.00
+Support: 13
+
+Virginica:
+Precision: 1.00
+Recall: 1.00
+F1-score: 1.00
+Support: 13
+
+Overall accuracy: 1.00 (100%)
+
+3. Interpretation
+
+Precision measures how many predicted positive classifications were correct.
+
+Recall measures how many actual samples of a class were correctly identified.
+
+The F1-score is the harmonic mean of precision and recall.
+
+All three classes achieved precision, recall, and F1-scores of 1.00 on this test split. The model correctly classified all 45 test samples.
+
+Conclusion
+
+The Random Forest classifier performed perfectly on this Iris test split. The confusion matrix and classification report confirm that no classification errors occurred in these test results.
