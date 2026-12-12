@@ -1,0 +1,39 @@
+Matplotlib is building the font cache; this may take a moment.
+===== LAB 17: FEATURE SELECTION AND IMPORTANCE =====
+Dataset rows: 569
+Original features: 30
+
+===== TOP 5 IMPORTANT FEATURES =====
+worst area              0.153892
+worst concave points    0.144663
+mean concave points     0.106210
+worst radius            0.077987
+mean concavity          0.068001
+
+Original feature accuracy: 0.9649
+
+===== FEATURE SELECTION EXPERIMENTS =====
+
+Threshold: 0.01
+Features retained: 19
+Features removed: 11
+Removed feature names: ['concavity error', 'mean smoothness', 'fractal dimension error', 'compactness error', 'worst fractal dimension', 'texture error', 'smoothness error', 'symmetry error', 'mean fractal dimension', 'mean symmetry', 'concave points error']
+Reduced accuracy: 0.9649
+Accuracy change: +0.0000
+
+Threshold: 0.02
+Features retained: 14
+Features removed: 16
+Removed feature names: ['mean compactness', 'mean texture', 'perimeter error', 'worst smoothness', 'worst symmetry', 'concavity error', 'mean smoothness', 'fractal dimension error', 'compactness error', 'worst fractal dimension', 'texture error', 'smoothness error', 'symmetry error', 'mean fractal dimension', 'mean symmetry', 'concave points error']
+Reduced accuracy: 0.9561
+Accuracy change: -0.0088
+
+Threshold: 0.03
+Features retained: 10
+Features removed: 20
+Removed feature names: ['area error', 'worst texture', 'worst compactness', 'radius error', 'mean compactness', 'mean texture', 'perimeter error', 'worst smoothness', 'worst symmetry', 'concavity error', 'mean smoothness', 'fractal dimension error', 'compactness error', 'worst fractal dimension', 'texture error', 'smoothness error', 'symmetry error', 'mean fractal dimension', 'mean symmetry', 'concave points error']
+Reduced accuracy: 0.9561
+Accuracy change: -0.0088
+
+Chart saved: importances.png
+===== LAB 17 EXECUTION COMPLETED =====
