@@ -1,0 +1,24 @@
+Dataset shape: (300, 3)
+
+Feature summary:
+         feature1       feature2      target
+count  300.000000     300.000000  300.000000
+mean    49.520460   49715.733195    0.503333
+std     29.434054   19803.821029    0.500824
+min      0.506158  -14825.346801    0.000000
+25%     23.908080   35480.903998    0.000000
+50%     51.171773   49692.400912    1.000000
+75%     75.685962   62701.747629    1.000000
+max     99.005385  111577.616169    1.000000
+
+Scaled training means:
+[ 1.40628250e-16 -4.90348503e-16]
+
+Scaled training standard deviations:
+[1. 1.]
+
+===== MODEL COMPARISON =====
+Accuracy without scaling: 0.6833
+Accuracy with scaling:    0.9167
+
+Feature scaling experiment completed successfully.
