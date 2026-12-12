@@ -1,0 +1,10 @@
+Lab 12 - Decision Tree Basics
+Environment verification
+Sat Dec 12 10:47:56 UTC 2026
+Python 3.12.3
+pip 24.0 from /home/ubuntu/Artificial-intelligence/Lab_12_Decision_Tree_Basics/venv/lib/python3.12/site-packages/pip (python 3.12)
+NumPy: 2.0.1
+Pandas: 2.2.2
+Scikit-learn: 1.5.1
+Matplotlib: 3.9.2
+Graphviz Python: 0.20.3

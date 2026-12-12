@@ -1,0 +1,6 @@
+===== TASK 1: MODEL EVALUATION =====
+Training accuracy: 1.00
+Test accuracy: 1.00
+Training samples: 105
+Testing samples: 45
+Dataset features: ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']
