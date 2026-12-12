@@ -1,0 +1,5 @@
+===== LAB 19: LOAD SAVED MODEL =====
+Loaded model predicts: versicolor
+Predictions equal original: True
+Loaded model accuracy: 1.0000
+PERSISTENCE VERIFICATION: PASSED

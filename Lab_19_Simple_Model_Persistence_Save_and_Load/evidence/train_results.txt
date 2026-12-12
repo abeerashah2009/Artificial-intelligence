@@ -1,0 +1,8 @@
+===== LAB 19: TRAIN MODEL =====
+Dataset samples: 150
+Training samples: 120
+Testing samples: 30
+Model accuracy: 1.0000
+Original model predicts: versicolor
+Model saved to random_forest_model.joblib
+Test data and expected predictions saved.

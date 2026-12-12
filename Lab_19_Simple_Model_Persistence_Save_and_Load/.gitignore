@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+random_forest_model.joblib
+X_test.npy
+expected.npy
