@@ -1,0 +1,23 @@
+===== LAB 18: INTRO TO CLUSTERING (K-MEANS) =====
+Dataset shape: (300, 2)
+
+===== ELBOW AND SILHOUETTE RESULTS =====
+k=1 inertia=2812.1
+k=2 inertia=1190.8 silhouette=0.543
+k=3 inertia=546.9 silhouette=0.589
+k=4 inertia=212.0 silhouette=0.682
+k=5 inertia=188.8 silhouette=0.592
+k=6 inertia=170.7 silhouette=0.493
+k=7 inertia=154.9 silhouette=0.393
+k=8 inertia=137.5 silhouette=0.321
+Best k by silhouette: 4
+
+Cluster sizes: [75, 75, 75, 75] total: 300
+Centroids:
+[[ 0.95  4.42]
+ [ 1.98  0.87]
+ [-1.37  7.75]
+ [-1.58  2.83]]
+
+Generated plots: dataset.png, elbow.png, clusters.png
+===== LAB 18 COMPLETED =====
