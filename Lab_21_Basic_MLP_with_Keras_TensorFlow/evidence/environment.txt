@@ -1,0 +1,23 @@
+===== ENVIRONMENT =====
+Python 3.12.3
+
+===== INSTALLED PACKAGES =====
+Name: tensorflow-cpu
+Version: 2.17.0
+Name: numpy
+Version: 1.26.4
+Name: lapack-lite
+Name: tempita
+Name: dragon4
+Name: libdivide
+Name: Meson
+Name: spin
+Name: OpenBLAS
+Name: LAPACK
+Name: GCC runtime library
+Name: libquadmath
+Name: keras
+Version: 3.16.0
+
+===== CPU =====
+4
