@@ -1,0 +1,38 @@
+Matplotlib is building the font cache; this may take a moment.
+===== TASK 1.1: DATASET SPLIT =====
+Train size: 105 Validation size: 45
+
+===== TASK 1.2: BASIC DECISION TREE =====
+Training Score: 1.000
+Validation Score: 1.000
+
+===== TASK 2: MODEL COMPLEXITY =====
+Depth  Train   Val
+    1  0.648  0.711
+    2  0.943  0.978
+    3  0.952  1.000
+    4  0.971  1.000
+    5  0.990  1.000
+    6  1.000  1.000
+    7  1.000  1.000
+    8  1.000  1.000
+    9  1.000  1.000
+
+First depth with training score 1.0: 6
+
+===== TASK 3: PERFORMANCE ANALYSIS =====
+Depth 1 training score: 0.648
+Depth 1 validation score: 0.711
+Best validation depth: 3
+Best validation score: 1.000
+Depth 1: Possible underfitting
+Depth 2: Good generalization
+Depth 3: Good generalization
+Depth 4: Good generalization
+Depth 5: Good generalization
+Depth 6: Good generalization
+Depth 7: Good generalization
+Depth 8: Good generalization
+Depth 9: Good generalization
+
+Plot saved successfully: depth.png

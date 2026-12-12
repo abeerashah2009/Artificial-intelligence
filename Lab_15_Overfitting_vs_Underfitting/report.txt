@@ -1,0 +1,65 @@
+LAB 15: OVERFITTING VS. UNDERFITTING
+====================================
+
+Task 1: Dataset and Basic Model
+--------------------------------
+Dataset: Iris
+Total samples: 150
+Features: 4
+Classes: 3
+Training samples: 105
+Validation samples: 45
+Split: 70% training / 30% validation
+Random state: 42
+
+Basic Decision Tree:
+Training accuracy: 1.000 (100%)
+Validation accuracy: 1.000 (100%)
+
+Task 2: Model Complexity
+-------------------------
+Maximum Depth | Training Accuracy | Validation Accuracy
+1             | 0.648              | 0.711
+2             | 0.943              | 0.978
+3             | 0.952              | 1.000
+4             | 0.971              | 1.000
+5             | 0.990              | 1.000
+6             | 1.000              | 1.000
+7             | 1.000              | 1.000
+8             | 1.000              | 1.000
+9             | 1.000              | 1.000
+
+First depth reaching 100% training accuracy: 6
+Best validation depth: 3
+Best validation accuracy: 100%
+
+Task 3: Underfitting and Overfitting Analysis
+----------------------------------------------
+Depth 1:
+Training accuracy is 64.8% and validation accuracy is
+71.1%. This indicates possible underfitting because the
+model is too simple to learn the dataset effectively.
+
+Depths 2 to 5:
+Training and validation accuracy improve. The model
+generalizes well on this validation split.
+
+Depths 6 to 9:
+Training and validation accuracy are both 100%.
+No validation performance reduction was observed.
+Therefore, overfitting was not demonstrated in this
+particular experiment.
+
+Conclusion
+----------
+Maximum tree depth controls Decision Tree complexity.
+A shallow tree can underfit, while an unnecessarily
+complex tree may overfit on other datasets.
+For this Iris experiment, depth 3 achieved the best
+validation accuracy with a simpler model.
+
+Output:
+- evidence/task_results.txt
+- depth.png
+
+Status: All three lab tasks executed successfully.
