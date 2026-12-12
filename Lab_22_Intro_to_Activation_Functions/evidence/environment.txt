@@ -1,0 +1,6 @@
+Python: 3.12.3
+TensorFlow: 2.17.0
+Scikit-learn: 1.5.2
+Pandas: 2.2.3
+NumPy: 1.26.4
+CPU cores: 4

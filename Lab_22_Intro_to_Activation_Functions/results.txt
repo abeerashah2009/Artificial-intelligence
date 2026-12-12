@@ -1,0 +1,5 @@
+activation  test_loss  test_accuracy
+   sigmoid     0.0976         1.0000
+      tanh     0.0593         1.0000
+      relu     0.0939         0.9667
+leaky_relu     0.1048         0.9667

@@ -1,0 +1,19 @@
+
+===== TRAINING SIGMOID =====
+sigmoid: Test Accuracy: 1.0000
+
+===== TRAINING TANH =====
+tanh: Test Accuracy: 1.0000
+
+===== TRAINING RELU =====
+relu: Test Accuracy: 0.9667
+
+===== TRAINING LEAKY_RELU =====
+leaky_relu: Test Accuracy: 0.9667
+
+===== ACTIVATION COMPARISON =====
+activation  test_loss  test_accuracy
+   sigmoid     0.0976         1.0000
+      tanh     0.0593         1.0000
+      relu     0.0939         0.9667
+leaky_relu     0.1048         0.9667
