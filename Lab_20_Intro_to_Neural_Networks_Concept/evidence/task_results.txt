@@ -1,0 +1,17 @@
+===== LAB 20: NEURAL NETWORK CONCEPTS =====
+Positive weighted sum: 2.3500
+Sigmoid activation: 0.9129
+ReLU activation: 2.3500
+
+Negative weighted sum: -2.1500
+Sigmoid activation: 0.1043
+ReLU activation: 0.0000
+
+Architecture: 3 input -> 2 hidden -> 1 output
+Neurons: 6
+Connections: 8
+Diagram saved: neural_network_diagram.svg
+
+TASK CHECK: Sigmoid and ReLU calculations passed
+TASK CHECK: Three-layer network diagram generated
+TASK CHECK: All validation checks passed
