@@ -1,0 +1,10 @@
+===== LAB 27 VERIFICATION =====
+NLTK: 3.9.1
+Dataset reviews: 2000
+Categories: negative, positive
+Total documents: 2000
+First 10 tokens: ['plot', ':', 'two', 'teen', 'couples', 'go', 'to', 'a', 'church', 'party']
+Total tokens: 841
+Top 10 words: [('movie', 6), ('film', 6), ('pretty', 5), ('make', 5), ('teen', 4), ('get', 3), ('one', 3), ('even', 3), ('like', 3), ('two', 2)]
+Clean words: 318
+Stopwords removed: 523

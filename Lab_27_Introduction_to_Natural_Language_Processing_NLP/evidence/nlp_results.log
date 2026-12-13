@@ -1,0 +1,12 @@
+===== TASK 1: DATASET =====
+Total documents: 2000
+Categories: ['neg', 'pos']
+
+===== TASK 2: TOKENIZATION =====
+First 10 tokens: ['plot', ':', 'two', 'teen', 'couples', 'go', 'to', 'a', 'church', 'party']
+Total tokens: 841
+
+===== TASK 3: WORD FREQUENCY =====
+Top 10 words: [('movie', 6), ('film', 6), ('pretty', 5), ('make', 5), ('teen', 4), ('get', 3), ('one', 3), ('even', 3), ('like', 3), ('two', 2)]
+Clean words: 318
+Stopwords removed: 523
