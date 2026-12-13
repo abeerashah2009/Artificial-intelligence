@@ -1,0 +1,11 @@
+Python: Python 3.12.3
+scikit-learn: 1.5.2 pandas: 2.2.3
+evidence/task1_bow.log:Shape: (4, 12)
+evidence/task2_tfidf.log:Shape: (4, 12)
+evidence/task2_tfidf.log:Shape: (4, 12)
+evidence/task3_comparison.log:Train size: 12 Test size: 4
+evidence/task3_comparison.log:BOW shape: (12, 44)
+evidence/task3_comparison.log:BOW Naive Bayes Accuracy: 0.25
+evidence/task3_comparison.log:TF-IDF shape: (12, 44)
+evidence/task3_comparison.log:TF-IDF row norms: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+evidence/task3_comparison.log:TF-IDF Naive Bayes Accuracy: 0.25

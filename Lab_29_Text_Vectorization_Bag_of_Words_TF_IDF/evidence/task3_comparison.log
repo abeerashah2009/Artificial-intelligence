@@ -1,0 +1,6 @@
+Train size: 12 Test size: 4
+BOW shape: (12, 44)
+BOW Naive Bayes Accuracy: 0.25
+TF-IDF shape: (12, 44)
+TF-IDF row norms: [1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+TF-IDF Naive Bayes Accuracy: 0.25

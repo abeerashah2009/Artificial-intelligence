@@ -1,0 +1,15 @@
+Feature Names: ['amazing' 'analytics' 'are' 'creating' 'crucial' 'for' 'is' 'learning'
+ 'love' 'machine' 'models' 'predictive']
+Bag-of-Words Matrix:
+ [[0 0 0 0 0 0 0 1 1 1 0 0]
+ [1 0 0 0 0 0 1 1 0 1 0 0]
+ [0 0 0 1 0 0 0 1 1 1 1 0]
+ [0 1 1 0 1 1 0 0 0 0 1 1]]
+Shape: (4, 12)
+   amazing  analytics  are  creating  ...  love  machine  models  predictive
+0        0          0    0         0  ...     1        1       0           0
+1        1          0    0         0  ...     0        1       0           0
+2        0          0    0         1  ...     1        1       1           0
+3        0          1    1         0  ...     0        0       1           1
+
+[4 rows x 12 columns]
