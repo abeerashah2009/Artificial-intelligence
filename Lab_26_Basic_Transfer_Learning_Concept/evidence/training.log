@@ -1,0 +1,14 @@
+Base layers: 154
+Base trainable: False
+Found 80 files belonging to 2 classes.
+Found 20 files belonging to 2 classes.
+/home/ubuntu/Artificial-intelligence/Lab_26_Basic_Transfer_Learning_Concept/venv/lib/python3.12/site-packages/keras/src/trainers/epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/3
+4/4 - 13s - 3s/step - accuracy: 0.8250 - loss: 0.3677 - val_accuracy: 1.0000 - val_loss: 0.0405
+Epoch 2/3
+4/4 - 5s - 1s/step - accuracy: 1.0000 - loss: 0.0205 - val_accuracy: 1.0000 - val_loss: 0.0048
+Epoch 3/3
+4/4 - 4s - 1s/step - accuracy: 1.0000 - loss: 0.0027 - val_accuracy: 1.0000 - val_loss: 0.0013
+Final val_accuracy: 1.0
+Plot saved: curves.png

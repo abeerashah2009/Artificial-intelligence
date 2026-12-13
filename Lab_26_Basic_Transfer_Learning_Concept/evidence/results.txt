@@ -1,0 +1,11 @@
+===== LAB 26 RESULTS =====
+MobileNetV2 layers: 154
+Base trainable: False
+Parameters: 2340033
+Dataset images: 100
+Epoch 1/3
+Epoch 2/3
+Epoch 3/3
+Final val_accuracy: 1.0
+Plot saved: curves.png
+curves.png: PNG image data, 800 x 600, 8-bit/color RGBA, non-interlaced
