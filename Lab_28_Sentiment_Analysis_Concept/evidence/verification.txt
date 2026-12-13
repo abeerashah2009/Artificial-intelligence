@@ -1,0 +1,13 @@
+===== LAB 28 VERIFICATION =====
+Python 3.12.3
+pandas: 2.2.3
+scikit-learn: 1.5.2
+Dataset: (400, 2)
+sentiment
+negative    200
+positive    200
+Training samples: 300
+Testing samples: 100
+Features: 32
+Model Accuracy: 0.92
+Target (>0.60): PASS

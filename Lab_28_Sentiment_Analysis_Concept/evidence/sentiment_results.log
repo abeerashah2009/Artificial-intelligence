@@ -1,0 +1,32 @@
+/home/ubuntu/Artificial-intelligence/Lab_28_Sentiment_Analysis_Concept/venv/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:455: OptimizeWarning: Unknown solver options: iprint
+  opt_res = optimize.minimize(
+===== TASK 1: PREPROCESSING =====
+Dataset shape: (400, 2)
+Cleaned samples:
+ the scenes was horrible and the acting was dull
+ the scenes was horrible and the ending was weak
+            i found the cast amazing really weak
+
+===== TASK 2: TRAINING =====
+Training samples: 300
+Testing samples: 100
+Model: Logistic Regression
+Features: 32
+
+===== TASK 3: EVALUATION =====
+Model Accuracy: 0.92
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    negative       0.90      0.94      0.92        50
+    positive       0.94      0.90      0.92        50
+
+    accuracy                           0.92       100
+   macro avg       0.92      0.92      0.92       100
+weighted avg       0.92      0.92      0.92       100
+
+Confusion Matrix:
+[[47  3]
+ [ 5 45]]
+Target (>0.60): PASS
