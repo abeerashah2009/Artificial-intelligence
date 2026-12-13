@@ -1,0 +1,10 @@
+===== LAB 30 VERIFICATION =====
+Python 3.12.3
+Syntax: PASS
+Welcome to the Simple Chatbot! (type 'bye' to exit)
+You: Bot: Hi there! How can I help you today?
+You: Bot: I am a simple chatbot created for this lab.
+You: Bot: I'm sorry, I didn't understand that.
+You: Bot: Goodbye! Have a great day!
+Bot: Goodbye! Have a great day!
+You: Bot: Goodbye! Have a great day!
