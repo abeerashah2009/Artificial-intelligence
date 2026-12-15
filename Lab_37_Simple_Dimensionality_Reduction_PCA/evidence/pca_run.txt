@@ -1,0 +1,29 @@
+Matplotlib is building the font cache; this may take a moment.
+=== TASK 1: LOAD IRIS DATASET ===
+Shape: (150, 4)
+Features: ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']
+Classes: ['setosa' 'versicolor' 'virginica']
+
+=== TASK 2: STANDARDIZE FEATURES ===
+Mean after scaling: [-0. -0. -0. -0.]
+Std after scaling: [1. 1. 1. 1.]
+
+=== TASK 3: APPLY PCA ===
+Transformed shape: (150, 4)
+
+=== TASK 4: EXPLAINED VARIANCE ===
+Explained variance ratio: [0.7296 0.2285 0.0367 0.0052]
+Cumulative variance: [0.7296 0.9581 0.9948 1.    ]
+Saved scree.png
+Components for 95% variance: 2
+
+=== TASK 5: CLASSIFICATION ===
+Accuracy with 2 PCA components: 0.9111
+Accuracy with all 4 features: 1.0000
+
+Classification results:
+                     Method  Accuracy
+           2 PCA components  0.911111
+All 4 standardized features  1.000000
+
+=== LAB 37 COMPLETE ===
