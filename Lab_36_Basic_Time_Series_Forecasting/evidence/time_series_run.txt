@@ -1,0 +1,47 @@
+Dataset created: 1461 records
+        Date  Temperature
+0 2020-01-01    16.165444
+1 2020-01-02    15.070877
+2 2020-01-03    16.818070
+3 2020-01-04    18.743888
+4 2020-01-05    15.404453
+CSV lines: 1462
+Loaded time series successfully
+Shape: (1461, 1)
+Frequency: <Day>
+            Temperature
+Date                   
+2020-01-01    16.165444
+2020-01-02    15.070877
+2020-01-03    16.818070
+2020-01-04    18.743888
+2020-01-05    15.404453
+            Temperature
+Date                   
+2023-12-27    20.762533
+2023-12-28    20.193255
+2023-12-29    22.185698
+2023-12-30    21.127924
+2023-12-31    19.680082
+Missing values: {'Temperature': 0}
+Saved temperature.png
+Training period: 2020-01-01 00:00:00 to 2022-12-31 00:00:00
+Training records: 1096
+Testing period: 2023-01-01 00:00:00 to 2023-12-31 00:00:00
+Testing records: 365
+Chronological split: no shuffle
+Training records: 1096
+Testing records: 365
+
+Fitting ARIMA(5,1,0)...
+ARIMA MSE: 50.794
+
+Fitting Linear Regression...
+Linear Regression MSE: 65.148
+
+Forecast comparison:
+            Model       MSE
+     ARIMA(5,1,0) 50.794020
+Linear Regression 65.147985
+
+Saved: arima_forecast.png, lr_forecast.png, forecast_comparison.csv
