@@ -1,0 +1,22 @@
+Initial State and Environment
+Initial State: 0
+Info: {'prob': 1}
+
+Single Random Action
+Action taken: 0
+New State: 0
+Reward: 0.0
+Episode Done: False
+
+Random Agent - Five Steps
+Step 0: Action: 3, New State: 0, Reward: 0.0, Done: False
+Step 1: Action: 2, New State: 1, Reward: 0.0, Done: False
+Step 2: Action: 1, New State: 5, Reward: 0.0, Done: True
+
+Known Path to the Goal
+Step 0: Action: 2, New State: 1, Reward: 0.0, Done: False
+Step 1: Action: 2, New State: 2, Reward: 0.0, Done: False
+Step 2: Action: 1, New State: 6, Reward: 0.0, Done: False
+Step 3: Action: 1, New State: 10, Reward: 0.0, Done: False
+Step 4: Action: 1, New State: 14, Reward: 0.0, Done: False
+Step 5: Action: 2, New State: 15, Reward: 1.0, Done: True

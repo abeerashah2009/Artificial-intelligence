@@ -1,0 +1,7 @@
+===== LAB 31 VERIFICATION =====
+Python 3.12.3
+Gymnasium: 1.0.0
+Syntax: PASS
+Initial State: 0
+Step 5: Action: 2, New State: 15, Reward: 1.0, Done: True
+Evidence: 22 lines
