@@ -1,0 +1,9 @@
+=== FORM HTML ===
+            Input Data: <input type="text" name="input_data">
+
+=== VALID FORM INPUT ===
+Prediction: [2]
+
+=== INVALID FORM INPUT ===
+Enter exactly 4 comma-separated numbers
+HTTP Status: 400

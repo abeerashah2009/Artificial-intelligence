@@ -1,0 +1,10 @@
+=== LAB 38 ENVIRONMENT ===
+Python 3.12.3
+Name: Flask
+Version: 3.0.3
+Name: scikit-learn
+Version: 1.5.1
+Name: streamlit
+Version: 1.38.0
+Name: joblib
+Version: 1.6.0

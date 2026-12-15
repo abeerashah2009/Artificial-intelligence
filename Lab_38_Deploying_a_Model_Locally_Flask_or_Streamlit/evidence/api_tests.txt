@@ -1,0 +1,7 @@
+=== VALID PREDICTION ===
+[0]
+
+=== INVALID PREDICTION ===
+{"error":"send {\"data\": [[4 numbers], ...]}"}
+
+HTTP Status: 400
