@@ -1,0 +1,2 @@
+Without augmentation: accuracy=0.8167, loss=1.4984
+With augmentation: accuracy=0.4833, loss=1.9794

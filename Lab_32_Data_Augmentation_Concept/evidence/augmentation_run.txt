@@ -1,0 +1,30 @@
+Sample image shape: (1, 128, 128, 3)
+Saved sample_image.png
+Saved augmentation preview: aug.png
+Training samples: 1437
+Testing samples: 360
+Epoch 1/5
+18/18 - 2s - 105ms/step - accuracy: 0.1227 - loss: 2.2682 - val_accuracy: 0.2604 - val_loss: 2.2223
+Epoch 2/5
+18/18 - 0s - 13ms/step - accuracy: 0.4456 - loss: 2.1501 - val_accuracy: 0.5764 - val_loss: 2.1040
+Epoch 3/5
+18/18 - 0s - 16ms/step - accuracy: 0.6745 - loss: 2.0108 - val_accuracy: 0.6806 - val_loss: 1.9464
+Epoch 4/5
+18/18 - 0s - 12ms/step - accuracy: 0.7424 - loss: 1.8299 - val_accuracy: 0.7431 - val_loss: 1.7508
+Epoch 5/5
+18/18 - 0s - 14ms/step - accuracy: 0.7981 - loss: 1.6112 - val_accuracy: 0.7917 - val_loss: 1.5272
+Epoch 1/5
+18/18 - 2s - 113ms/step - accuracy: 0.1175 - loss: 2.2956 - val_accuracy: 0.1215 - val_loss: 2.2787
+Epoch 2/5
+18/18 - 0s - 12ms/step - accuracy: 0.2228 - loss: 2.2594 - val_accuracy: 0.2639 - val_loss: 2.2282
+Epoch 3/5
+18/18 - 0s - 12ms/step - accuracy: 0.2916 - loss: 2.2193 - val_accuracy: 0.3229 - val_loss: 2.1704
+Epoch 4/5
+18/18 - 0s - 12ms/step - accuracy: 0.3699 - loss: 2.1665 - val_accuracy: 0.3924 - val_loss: 2.0940
+Epoch 5/5
+18/18 - 0s - 13ms/step - accuracy: 0.3664 - loss: 2.1113 - val_accuracy: 0.4236 - val_loss: 2.0061
+
+TEST SET COMPARISON
+Without augmentation - accuracy: 0.8167, loss: 1.4984
+With augmentation    - accuracy: 0.4833, loss: 1.9794
+Saved comparison.txt
