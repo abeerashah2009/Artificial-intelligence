@@ -1,0 +1,6 @@
+Random Forest Accuracy: 1.000
+Decision Tree Accuracy: 1.000
+Random Forest 5-fold CV: 0.967
+Decision Tree 5-fold CV: 0.953
+Gradient Boosting Accuracy: 1.000
+Gradient Boosting 5-fold CV: 0.960
