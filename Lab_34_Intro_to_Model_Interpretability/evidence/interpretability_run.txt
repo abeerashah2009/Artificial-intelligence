@@ -1,0 +1,31 @@
+Accuracy: 1.0
+Classification report:
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        19
+  versicolor       1.00      1.00      1.00        13
+   virginica       1.00      1.00      1.00        13
+
+    accuracy                           1.00        45
+   macro avg       1.00      1.00      1.00        45
+weighted avg       1.00      1.00      1.00        45
+
+SHAP values type: ndarray
+SHAP explanation shape: (45, 4, 3)
+Sample index: 0
+Actual class: versicolor
+Predicted class: versicolor
+Sample features:
+sepal length (cm)    6.1
+sepal width (cm)     2.8
+petal length (cm)    4.7
+petal width (cm)     1.2
+Name: 73, dtype: float64
+Feature importance:
+          feature  mean_absolute_shap
+ petal width (cm)            0.207417
+petal length (cm)            0.202350
+sepal length (cm)            0.046702
+ sepal width (cm)            0.014223
+Saved: shap_feature_importance.png
+Saved: shap_sample_explanation.png

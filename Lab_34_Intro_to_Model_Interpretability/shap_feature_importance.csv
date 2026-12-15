@@ -1,0 +1,5 @@
+feature,mean_absolute_shap
+petal width (cm),0.2074172323803184
+petal length (cm),0.20235023346713205
+sepal length (cm),0.046702163710751005
+sepal width (cm),0.014222942502504783
