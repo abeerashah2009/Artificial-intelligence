@@ -1,0 +1,10 @@
+Dataset shape: (20640, 9)
+Missing values: 0
+BedroomRatio created
+Train rows: 16512 Test rows: 4128
+Root Mean Squared Error: 0.506
+Top features:
+MedInc      0.523758
+AveOccup    0.135683
+Latitude    0.085685
+Report created: report.md
