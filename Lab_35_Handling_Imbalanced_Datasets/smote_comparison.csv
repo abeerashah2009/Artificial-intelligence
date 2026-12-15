@@ -1,0 +1,4 @@
+Metric,Before SMOTE,After SMOTE
+Precision,1.0,1.0
+Recall,0.3333333333333333,1.0
+F1-score,0.5,1.0
